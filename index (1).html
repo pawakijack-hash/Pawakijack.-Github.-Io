@@ -1,0 +1,185 @@
+<!-- 
+Online HTML, CSS and JavaScript editor to run code online.
+-->
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abdurajak A Pawaki Jr   — BS Information Technology student portfolio">
+  <title>Pawaki,Jr Abdurajak A| Portfolio</title>
+  <style>
+    :root {
+      --bg: #100d20; --panel: #211b39; --panel2: #19152d;
+      --text: #f5efff; --muted: #c4bbd7; --blue: #f9a8d4;
+      --: #a78bfa; --blue: #93c5fd; --line: rgba(220,190,255,.17);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      color: var(--text); line-height: 1.7;
+      background: radial-gradient(ellipse at 12% 42%, #1c2441 0, transparent 35%),
+                  radial-gradient(ellipse at 88% 24%, #241638 0, transparent 32%), var(--bg);
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1120px, 90%); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 20; backdrop-filter: blur(18px);
+      background: rgba(16,13,32,.88); border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 78px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .logo { font-size: 1.8rem; font-weight: 900; letter-spacing: 2px; color: var(--purple); }
+    nav { display:flex; align-items:center; gap:25px; }
+    nav a { color: #e3dced; font-size: .95rem; transition: color .2s; }
+    nav a:hover { color: var(--pink); }
+    .menu-btn { display:none; background:none; color:white; border:0; font-size:1.8rem; cursor:pointer; }
+    section { padding: 105px 0; }
+    .hero { min-height: 690px; display:grid; grid-template-columns: .9fr 1.1fr; align-items:center; gap:65px; }
+    .photo-wrap { width:min(390px,100%); margin:auto; padding:10px; border-radius: 48% 48% 28px 28px;
+      background: linear-gradient(140deg,#b18bff,#ee8fca,#83c8ff); box-shadow:0 20px 70px #b47ce533; }
+    .photo-wrap img { display:block; width:100%; height:480px; object-fit:cover; object-position:center 45%;
+      border-radius: 48% 48% 22px 22px; }
+    .eyebrow { color:var(--blue); text-transform:uppercase; letter-spacing:5px; font-weight:800; font-size:.9rem; }
+    h1 { font-size: clamp(2.8rem,6vw,5.2rem); line-height:1.08; margin:18px 0 22px; letter-spacing:-2px; }
+    .gradient { background:linear-gradient(90deg,#b49aff,#f2a2d5,#9bcfff); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .lead { color:var(--muted); font-size:1.12rem; max-width:620px; }
+    .btn { display:inline-block; margin-top:30px; padding:13px 30px; border-radius:40px;
+      background:linear-gradient(100deg,#8d6be8,#d86db8); color:white; font-weight:700;
+      box-shadow:0 10px 28px #b86bd633; transition:transform .2s; }
+    .btn:hover { transform:translateY(-3px); }
+    .section-head { text-align:center; margin-bottom:48px; }
+    .section-head h2 { font-size:clamp(2.2rem,4vw,3.2rem); line-height:1.2; color:var(--purple); }
+    .section-head p { color:var(--muted); margin-top:12px; }
+    .card { background:linear-gradient(145deg,rgba(42,33,69,.9),rgba(26,22,47,.94));
+      border:1px solid var(--line); border-radius:28px; padding:34px; box-shadow:0 18px 55px #0002; }
+    .about-card { max-width:900px; margin:auto; font-size:1.1rem; color:#ddd5e9; }
+    .about-card p + p { margin-top:17px; }
+    .facts { display:flex; flex-wrap:wrap; gap:12px 28px; margin-top:28px; }
+    .facts span strong { color:var(--pink); }
+    .grid { display:grid; grid-template-columns:repeat( auto-fit, minmax(220px,1fr)); gap:22px; }
+    .skill, .hobby, .project { text-align:center; }
+    .emoji { font-size:2.8rem; margin-bottom:12px; display:block; }
+    .card h3 { color:var(--pink); font-size:1.35rem; margin:8px 0; }
+    .card p { color:var(--muted); }
+    .project { text-align:left; }
+    .project .emoji { text-align:left; }
+    .project a { color:var(--blue); display:inline-block; margin-top:14px; font-weight:700; }
+    .contact-card { max-width:720px; margin:auto; text-align:center; }
+    .contact-card p { margin:10px 0; }
+    footer { border-top:1px solid var(--line); text-align:center; padding:25px 12px; color:var(--muted); }
+    @media (max-width:760px) {
+      .nav { min-height:70px; }
+      .menu-btn { display:block; }
+      nav { display:none; position:absolute; top:70px; left:0; right:0; padding:18px 5%;
+        background:#151128; border-bottom:1px solid var(--line); flex-direction:column; gap:14px; }
+      nav.open { display:flex; }
+      .hero { grid-template-columns:1fr; gap:38px; text-align:center; padding-top:65px; }
+      .hero .lead { margin:auto; }
+      .photo-wrap { width:min(330px,90%); }
+      .photo-wrap img { height:400px; }
+      section { padding:78px 0; }
+      .about-card { padding:26px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="#home">PAWAKI .</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#hobbies">Hobbies</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container hero" id="home">
+    <div class="photo-wrap"><img src="profile.jpg" alt="Portrait of Abdurajak Pawaki Jr. "></div>
+    <div>
+      <p class="eyebrow">Hello and welcome</p>
+      <h1>I'm <span class="gradient">Abdurajak Pawaki
+      </span></h1>
+      <p class="lead">A First-Year BSIT Student at Mindanao State University. I am a passionate about technology who loves technology,coding and solving real-world problems.</p>
+      <a class="btn" href="#about">Explore More ✨</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head"><h2>About Me</h2><p>A little introduction about myself</p></div>
+      <div class="card about-card">
+        <p>Hello! I am <strong class="gradient">Abdurajak Pawaki Jr. </strong>, a first-year college student taking Bachelor of Science in Information Technology (BSIT) at Mindanao State University.</p>
+        <p>Outside of schools, I enjoy exploring new programming skills and working.</p>
+        <div class="facts">
+          <span><strong>Course:</strong> BS Information Technology</span>
+          <span><strong>School:</strong> Mindanao State University</span>
+          <span><strong>Location:</strong> Kasalamatan, Village, Sulu</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="section-head"><h2>My Skills</h2><p>My abilities and things I continue to improve</p></div>
+      <div class="grid">
+        <article class="card skill"><span class="emoji">🌐</span><h3>HTML</h3><p>Creating the structure of web pages.</p></article>
+        <article class="card skill"><span class="emoji">🎨</span><h3>CSS</h3><p>Designing beautiful and organized websites.</p></article>
+        <article class="card skill"><span class="emoji">💻</span><h3>JavaScript</h3><p>Learning basic programming and interactions.</p></article>
+        <article class="card skill"><span class="emoji">⚙️</span><h3>C++</h3><p>Understanding programming fundamentals.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="hobbies">
+    <div class="container">
+      <div class="section-head"><h2>My Hobbies</h2><p>Things I enjoy doing in my free time</p></div>
+      <div class="grid">
+        <article class="card hobby"><span class="emoji">🎮</span><h3>Gaming</h3><p>Expressing creativity through movement.</p></article>
+        <article class="card hobby"><span class="emoji">📚</span><h3>Learning</h3><p>Discovering new ideas, skills, and technology.</p></article>
+        <article class="card hobby"><span class="emoji">🌅</span><h3>Hiking</h3><p>Enjoying new destination to .</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <div class="section-head"><h2>My Projects</h2><p>A few projects from my learning journey</p></div>
+      <div class="grid">
+        <article class="card project"><span class="emoji">🤡</span><h3>Personal Portfolio</h3><p>A personal website introducing who I am, my skills, and my interests.</p></article>
+        <article class="card project"><span class="emoji">🧩</span><h3>Programming Practice</h3><p>Small exercises and beginner projects as I continue learning HTML, CSS, JavaScript, and C++.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-head"><h2>Contact Me</h2><p>Thank you for visiting my portfolio!</p></div>
+      <div class="card contact-card">
+        <span class="emoji">💌</span>
+        <h3>Let's connect</h3>
+        <p>Have a question or want to say hello? Add your preferred email or social media link here.</p>
+        <p><strong class="gradient">Abdurajak Pawaki Jr. </strong></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© <span id="year"></span> Pawaki,Jr Abdurajak A. Made with creativity and passion.</footer>
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(isOpen));
+  });
+  navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
